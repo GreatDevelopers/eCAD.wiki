@@ -12,3 +12,4 @@
 2. Trim, scale, mirror, rotate operations
 3. Paper space
 4. Tags
+5. Hatching
