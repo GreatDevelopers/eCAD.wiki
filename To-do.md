@@ -5,6 +5,7 @@
 5. Dimensioning
 6. Scripting
 7. Arc entity
+8. Grid
 
 **Wishlist**
 
