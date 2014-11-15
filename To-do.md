@@ -1,5 +1,5 @@
 1. Running on Windows/Mac
-2. Undo/redo for move command
+2. Undo/redo for move command 
 3. Copy-paste
 4. Cut-paste
 5. Dimensioning
@@ -14,3 +14,5 @@
 3. Paper space
 4. Tags
 5. Hatching
+6. Snapping
+7. Drawing different entities in different ways
