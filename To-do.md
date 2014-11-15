@@ -1,11 +1,10 @@
-1. Running on Windows/Mac
-2. Undo/redo for move command 
-3. Copy-paste
-4. Cut-paste
-5. Dimensioning
-6. Scripting
-7. Arc entity
-8. Grid
+1. Running on Windows/Mac  
+2. Copy-paste
+3. Cut-paste
+4. Dimensioning
+5. Scripting
+6. Arc entity
+7. Grid
 
 **Wishlist**
 
