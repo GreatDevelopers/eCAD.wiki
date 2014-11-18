@@ -29,3 +29,5 @@
     * functionname,
     * function_name,
     * _function_name, are not acceptable according to the naming convention.
+
+4. The number of characters in a line should not exceed 80.
