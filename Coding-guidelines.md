@@ -33,17 +33,46 @@
 4. The number of characters in a line should not exceed 80.
 
 5. The functions should be declared together and variables together. e.g.  
+   ```
    void function1();  
-   void function2(); // function together
+   void function2(); // functions together
 
    int variable1;  
    int variable2; // variables together
+   ```
 
    It should not be like:  
+   ```
    void function1();  
    int variable1;  
    void function2();  // functions along with a variable in one block
  
    int variable2; 
+   ```
 
    Anything of the second form is not recommended to be done.
+
+6. A line between **if** and **else** blocks: An empty line must be there between **if** and **else** blocks if each contains multiple statements. Otherwise, this empty line can be avoided. e.g.  
+    ```    
+    if (condition)  
+    {    
+      /* do something  
+       * do more */  
+    }  
+  
+    else  
+    {  
+      /* do something  
+       * do more */  
+    }
+    ```
+
+    Or it can be like:  
+    ```
+    if (condition)    
+      // do something  
+    else  
+      // do something  
+    ```
+
+   Anything of form other than this is not recommended. It keeps code readability good.
