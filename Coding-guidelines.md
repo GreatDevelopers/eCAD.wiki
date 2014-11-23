@@ -32,19 +32,17 @@
 
 4. The number of characters in a line should not exceed 80.
 
-5. The functions should be declared together and variables together. e.g. 
-
+5. The functions should be declared together and variables together. e.g.  
    void function1();  
-   void function2();
+   void function2(); // function together
 
    int variable1;  
-   int variable2;
+   int variable2; // variables together
 
-   It should not be like:
-   
+   It should not be like:  
    void function1();  
    int variable1;  
-   void function2();  
+   void function2();  // functions along with a variable in one block
  
    int variable2; 
 
