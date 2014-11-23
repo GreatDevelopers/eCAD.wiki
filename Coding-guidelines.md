@@ -31,3 +31,21 @@
     * _function_name, are not acceptable according to the naming convention.
 
 4. The number of characters in a line should not exceed 80.
+
+5. The functions should be declared together and variables together. e.g. 
+
+   void function1();  
+   void function2();
+
+   int variable1;  
+   int variable2;
+
+   It should not be like:
+   
+   void function1();  
+   int variable1;  
+   void function2();  
+ 
+   int variable2; 
+
+   Anything of the second form is not recommended to be done.
