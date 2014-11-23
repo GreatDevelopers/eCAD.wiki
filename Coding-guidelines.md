@@ -56,14 +56,18 @@
     ```    
     if (condition)  
     {    
-      /* do something  
-       * do more */  
+      /**
+      * do something  
+      * do more 
+      */  
     }  
   
     else  
     {  
-      /* do something  
-       * do more */  
+      /**
+      * do something  
+      * do more 
+      */  
     }
     ```
 
