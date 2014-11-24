@@ -44,6 +44,14 @@ e.g.
      ```  
      Keeping a space before and after the **colon** is advised.
 
+   * There should be a space before and after each operand.  
+   e.g.  
+       ```
+       x = y + z; // correct
+       x = y+z; // incorrect
+       ```  
+      _Note: This is to be done for all the operands._  
+
 3. **camel-Casing:**  
 The naming standard for names to be followed is camel-Casing.  
 e.g.  
