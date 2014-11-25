@@ -1,14 +1,21 @@
 1. **Meaningful names of variables, classes and functions:**  
 The name of any variable, class or function should clearly imply what it does. Assigning a random name to any of these should not be done.
 
-   e.g. `myFunctionName()` is not a meaningful name.
+   e.g. `myFunctionName()` is not a meaningful name.  
+
+   And the names of the `signals` and `slots` should be named like  
+   e.g.
+   ```
+   setSelectionSignal(); // append 'Signal' keyword at the end of signal name  
+   insertItemSlot(); // append 'Slot' keyword at the end of slot name 
+   ```
 
 2. **Spacing:**  
 Proper indentation and spacing is to be followed. 
    * No space should precede the **comma**.  
 e.g. 
       ```
-      int a, b;  // correct  
+      int a, b; // correct  
       int a ,b; // incorrect  
       int a , b; // incorrect 
       ``` 
@@ -123,4 +130,17 @@ e.g.
       // do something  
     ```
 
+   If there is a variable definition or function call before or after the if-else block, there should be an empty line between the two as shown below.
+    ```
+    int x = y + z;
+    functionCall();
+
+    if (condition)    
+      // do something  
+    else  
+      // do something  
+
+    anotherFuntion();
+    ```
+   _Note: Similar style should be followed for other blocks (for, foreach, etc.) as well._  
    Anything of form other than this is not recommended. It keeps code readability good.
