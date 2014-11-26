@@ -3,7 +3,7 @@
 3. Cut-paste
 4. Dimensioning
 5. Scripting
-6. Arc entity
+6. ~~Arc entity~~
 7. Grid
 
 **Wishlist**
@@ -15,3 +15,5 @@
 5. Hatching
 6. Snapping
 7. Drawing different entities in different ways
+8. Line width/weight
+9. Polyline
