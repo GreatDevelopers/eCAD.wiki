@@ -2,7 +2,7 @@
 2. Copy-paste
 3. Cut-paste
 4. Dimensioning
-5. Scripting
+5. ~~Scripting~~
 6. ~~Arc entity~~
 7. Grid
 
