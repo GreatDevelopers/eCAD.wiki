@@ -1,10 +1,11 @@
-1. Running on Windows/Mac  
-2. Copy-paste
-3. Cut-paste
-4. Dimensioning
-5. ~~Scripting~~
-6. ~~Arc entity~~
-7. Grid
+1. Setting the origin of drawing area at bottom left corner
+2. Running on Windows/Mac  
+3. Copy-paste
+4. Cut-paste
+5. Dimensioning
+6. ~~Scripting~~
+7. ~~Arc entity~~
+8. Grid
 
 **Wishlist**
 
