@@ -15,6 +15,6 @@
 5. Hatching
 6. Snapping
 7. Drawing different entities in different ways
-8. ~~Line width/weight~~
+8. Modifying line width/weight
 9. Polyline
 10. Opening previous sessions
