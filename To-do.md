@@ -1,4 +1,4 @@
-1. Setting the origin of drawing area at bottom left corner
+1. ~~Setting the origin of drawing area at bottom left corner~~
 2. Running on Windows/Mac  
 3. Copy-paste
 4. Cut-paste
