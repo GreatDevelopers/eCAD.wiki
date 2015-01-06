@@ -7,6 +7,7 @@
 7. ~~Arc entity~~
 8. ~~Grid~~
 9. ~~Snapping~~
+10. Setting control points for entities
 
 **Wishlist**
 
